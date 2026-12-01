@@ -1,0 +1,6 @@
+{
+  "name": "Kotak Mainan 3D",
+  "description": "Kotak mainan 3D interaktif yang ceria dengan karakter kartun lucu, panggung diorama tematik, efek suara mainan, dan sapaan Bahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
